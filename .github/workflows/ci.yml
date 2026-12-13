@@ -1,0 +1,27 @@
+
+name: Website CI
+
+on:
+  pull_request:
+    branches:
+      - develop
+  push:
+    branches:
+      - develop
+
+jobs:
+  check-website:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Get project files
+        uses: actions/checkout@v4
+
+      - name: Check HTML file exists
+        run: test -f index.html
+
+      - name: Check CSS file exists
+        run: test -f style.css
+
+      - name: CI passed
+        run: echo "Website files check passed!"
