@@ -1,0 +1,152 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #101014;
+    color: white;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+
+section {
+    padding: 80px 10%;
+}
+
+.tag {
+    color: #c4ff4d;
+    letter-spacing: 3px;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: clamp(60px, 10vw, 110px);
+    line-height: 1;
+    margin: 25px 0;
+}
+
+h1 span, h2 span {
+    color: #c4ff4d;
+}
+
+h2 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+section > p:not(.tag) {
+    color: #aaa;
+    max-width: 650px;
+}
+
+.hero {
+    min-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: radial-gradient(circle at 80% 30%, #38234c, #101014 60%);
+}
+
+.hero a {
+    color: #101014;
+    background: #c4ff4d;
+    padding: 12px 20px;
+    margin-top: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    width: fit-content;
+}
+
+.hero a:hover {
+    background: white;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 35px;
+}
+
+article {
+    background: #1c1c25;
+    padding: 20px;
+    border: 1px solid #333;
+}
+
+article h3 {
+    margin: 15px 0;
+}
+
+article p {
+    color: #aaa;
+    font-size: 14px;
+}
+
+.art {
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.painting {
+    background: linear-gradient(135deg, #ff4dce, #5935a5);
+}
+
+.design {
+    background: linear-gradient(135deg, #c4ff4d, #235c67);
+    color: #101014;
+}
+
+.model {
+    background: linear-gradient(135deg, #4dfff3, #5525a5);
+}
+
+.tools {
+    background: #17171e;
+}
+
+.ending {
+    text-align: center;
+    background: radial-gradient(circle, #30263e, #101014 65%);
+}
+
+.ending h2 {
+    font-size: clamp(60px, 10vw, 100px);
+    line-height: 1.1;
+    margin: 35px 0;
+}
+
+.ending > p:not(.tag) {
+    margin: auto;
+}
+
+footer {
+    margin-top: 70px;
+    border-top: 1px solid #333;
+    padding-top: 25px;
+    font-size: 12px;
+    color: #888;
+}
+
+@media (max-width: 650px) {
+    section {
+        padding: 60px 7%;
+    }
+
+    h2 {
+        font-size: 32px;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}
